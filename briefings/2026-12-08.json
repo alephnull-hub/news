@@ -1,0 +1,912 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "07:55",
+ "collection": {
+  "window": "12/07 07:40 – 12/08 07:40 KST",
+  "feeds_ok": 30,
+  "feeds_total": 30,
+  "articles": 1221,
+  "failed": []
+ },
+ "title": "오늘의 비즈니스·경제 브리핑",
+ "lead": "테슬라·스페이스X 합병 무산(테슬라 −10.36%)과 엔비디아 분기보고서 제출 지연(−5.72%)이 겹치며 뉴욕 나스닥이 1.49%, 필라델피아 반도체지수가 3.96% 떨어졌고, 국내에서는 LG에너지솔루션이 사이버 공격으로 전 세계 15개 생산시설을 멈췄다가 약 32시간 만에 순차 재가동에 들어갔습니다. 코스피는 5,223.94(−0.34%)로 버텼고 원/달러 환율은 1,314.4원으로 2년 2개월 만의 최저를 기록한 가운데, 10일 새벽(한국시간) FOMC 금리 결정과 같은 날 밤 미국 11월 CPI가 이번 주 방향을 가를 변수입니다.",
+ "market": {
+  "note": "국내 12/7 종가 · 미국 12/7(현지) 종가 기준",
+  "tiles": [
+   {
+    "name": "코스피",
+    "value": "5,223.94",
+    "change": "17.61 (0.34%)",
+    "dir": "down",
+    "note": "12/7 · 연합뉴스"
+   },
+   {
+    "name": "코스닥",
+    "value": "707.27",
+    "change": "4.12 (0.58%)",
+    "dir": "down",
+    "note": "12/7 · 연합뉴스"
+   },
+   {
+    "name": "원/달러",
+    "value": "1,314.4",
+    "change": "8.3원",
+    "dir": "down",
+    "note": "12/7 15:30 · 연합뉴스"
+   },
+   {
+    "name": "국고채 10년",
+    "value": "3.878%",
+    "change": "5.1bp",
+    "dir": "down",
+    "note": "12/7 · 연합뉴스"
+   },
+   {
+    "name": "S&P 500",
+    "value": "7,222.54",
+    "change": "74.53 (1.02%)",
+    "dir": "down",
+    "note": "12/7 · 연합뉴스"
+   },
+   {
+    "name": "나스닥",
+    "value": "23,826.04",
+    "change": "360.74 (1.49%)",
+    "dir": "down",
+    "note": "12/7 · 연합뉴스"
+   },
+   {
+    "name": "다우",
+    "value": "50,420.61",
+    "change": "340.18 (0.67%)",
+    "dir": "down",
+    "note": "12/7 · 연합뉴스"
+   },
+   {
+    "name": "필라델피아 반도체",
+    "value": "8,991.85",
+    "change": "370.64 (3.96%)",
+    "dir": "down",
+    "note": "12/7 · 서울경제"
+   },
+   {
+    "name": "WTI",
+    "value": "81.59달러",
+    "change": "1.88%",
+    "dir": "down",
+    "note": "12/7 · 한국경제·파이낸셜뉴스 (1월물)"
+   },
+   {
+    "name": "브렌트",
+    "value": "89.89달러",
+    "change": "1.90%",
+    "dir": "down",
+    "note": "12/7 · 한국경제·파이낸셜뉴스 (2월물)"
+   },
+   {
+    "name": "미 국채 10년",
+    "value": "5.004%",
+    "change": "1.8bp",
+    "dir": "down",
+    "note": "12/7 · 서울파이낸스"
+   },
+   {
+    "name": "VIX",
+    "value": "23.26",
+    "change": "7.34%",
+    "dir": "up",
+    "note": "12/7 · 연합뉴스"
+   }
+  ],
+  "foot": "코스피는 지난 4일 5.01% 급락한 뒤 7일 1.90% 오른 5,341.38로 출발했지만 등락 끝에 약보합으로 마감했습니다. 외국인 5,891억 원, 기관 3,037억 원, 개인 16억 원이 순매도했고 기타법인만 8,917억 원 순매수했습니다. 삼성전자는 1.75% 내린 18만5,500원, SK하이닉스는 1.52% 내린 123만4,000원으로 2거래일 연속 하락했습니다. 국고채 3년물은 3.7bp 내린 3.704%였습니다. 뉴욕에서는 마이크론(−6.73%)·샌디스크(−11.35%)·SK하이닉스 ADR(−5.78%) 등 메모리주가 크게 빠졌고, 비트코인은 2.5% 올라 4만7천달러선에서 거래됐습니다. 국제유가는 호르무즈 해협 유조선 피습에도 공급 과잉 전망에 3거래일 연속 내렸으며, WTI·브렌트의 하락 폭(달러)은 보도되지 않아 등락률만 적었습니다. 미 국채 10년물 금리는 한 개 매체(서울파이낸스)에서만 확인했습니다.",
+  "sources": [
+   {
+    "label": "연합뉴스 (코스피 마감 종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261207119351008"
+   },
+   {
+    "label": "연합뉴스 (국고채 금리)",
+    "url": "https://www.yna.co.kr/view/AKR20261207137151008"
+   },
+   {
+    "label": "연합뉴스 (원/달러 환율)",
+    "url": "https://www.yna.co.kr/view/AKR20261207117700002"
+   },
+   {
+    "label": "연합뉴스 (뉴욕증시 종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261208010751072"
+   },
+   {
+    "label": "서울경제 (필라델피아 반도체지수)",
+    "url": "https://m.sedaily.com/article/20123890"
+   },
+   {
+    "label": "서울파이낸스 (뉴욕증시·미 국채)",
+    "url": "https://www.seoulfn.com/news/articleView.html?idxno=645191"
+   },
+   {
+    "label": "파이낸셜뉴스 (국제유가)",
+    "url": "https://fnnews.com/news/202612080549106900"
+   }
+  ]
+ },
+ "domestic": [
+  {
+   "title": "코스피 0.34% 내린 5,223.94…AI 악재·FOMC 경계에 삼전닉스 2거래일 하락",
+   "tags": [
+    "증시",
+    "반도체"
+   ],
+   "count": 29,
+   "summary": "코스피는 7일 1.90% 오른 5,341.38로 출발했지만 장중 내내 등락하다 17.61포인트(0.34%) 내린 5,223.94로 마쳤고, 코스닥도 0.58% 내린 707.27이었습니다. 외국인·기관·개인이 모두 순매도했고 외국인은 SK하이닉스 3,415억 원, 삼성전자 1,469억 원을 팔았습니다. 오픈AI 매출 성장 둔화 보도와 엔비디아 분기보고서 제출 지연, 모건스탠리가 전한 중국 CXMT의 HBM3E 양산(초기 수율 40%) 소식이 반도체주에 부담이 됐습니다. 일본계 노무라도 반년 만에 삼성전자·SK하이닉스 목표주가를 낮췄습니다.",
+   "why": "8일 새벽 뉴욕에서 필라델피아 반도체지수가 3.96% 빠지고 SK하이닉스 ADR이 5.78% 내려 오늘 국내 반도체주에도 하방 압력이 이어질 수 있습니다. 10일 FOMC와 미 CPI를 앞두고 외국인 수급이 돌아오는지가 지수 방향을 가를 것으로 보입니다.",
+   "sources": [
+    {
+     "label": "연합뉴스 (코스피 마감 종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261207119351008"
+    },
+    {
+     "label": "연합뉴스 (삼전닉스 특징주)",
+     "url": "https://www.yna.co.kr/view/AKR20261207032451008"
+    },
+    {
+     "label": "연합뉴스 (CXMT HBM3E)",
+     "url": "https://www.yna.co.kr/view/AKR20261207154500089"
+    },
+    {
+     "label": "매일경제 (노무라 목표가)",
+     "url": "https://www.mk.co.kr/news/stock/12227624"
+    },
+    {
+     "label": "한국경제 (삼전-마이크론 저울질)",
+     "url": "https://www.hankyung.com/article/2026120749141"
+    }
+   ]
+  },
+  {
+   "title": "LG엔솔, 사이버 공격에 전 세계 15개 공장 셧다운…32시간 만에 10곳 재가동",
+   "tags": [
+    "보안",
+    "배터리",
+    "제조업"
+   ],
+   "count": 25,
+   "summary": "LG에너지솔루션은 6일 새벽 랜섬웨어로 추정되는 외부 사이버 공격을 확인하고 오전 7시부터 6개국 15개 생산시설 가동을 모두 멈췄습니다. 약 32시간 만인 7일 오후 미국 내 7곳을 시작으로 중국 난징1·빈강, 폴란드 브로츠와프까지 10곳이 재가동했고, 오창 등 나머지 5곳은 점검 후 순차 재개합니다. 회사는 기술·정보 탈취나 공장 제어권 상실은 없었다고 밝혔고, 주가는 2.74% 내렸습니다. 같은 날 산업은행도 해킹으로 고객 216명의 주민등록번호·계좌번호 등이 유출된 것으로 잠정 파악됐습니다.",
+   "why": "연합뉴스는 일주일 안에 정상화되면 실적 영향이 제한적이라는 관측을 전했지만, 한국경제는 하루 매출 약 1,100억 원이 멈췄다고 짚어 복구 속도가 관건입니다. 제조·금융권 연쇄 해킹으로 보안 투자 확대 압력이 커지고 코스닥 보안주 8개가 상한가를 기록하는 등 시장 반응도 컸습니다.",
+   "sources": [
+    {
+     "label": "연합뉴스 (LG엔솔 종합3보)",
+     "url": "https://www.yna.co.kr/view/AKR20261207138751003"
+    },
+    {
+     "label": "한국경제 (하루 매출 1,100억)",
+     "url": "https://www.hankyung.com/article/2026120749071"
+    },
+    {
+     "label": "매일경제 (산업은행 해킹)",
+     "url": "https://www.mk.co.kr/news/economy/12228174"
+    },
+    {
+     "label": "전자신문 (국책은행 보안인력)",
+     "url": "https://www.etnews.com/20261207000149"
+    },
+    {
+     "label": "매일경제 (보안주 상한가)",
+     "url": "https://www.mk.co.kr/news/stock/12228125"
+    }
+   ]
+  },
+  {
+   "title": "'AI가 암호 뚫는다' 공포…보안주 8개 상한가, 비트코인 급락에 국내 거래대금 2.3배",
+   "tags": [
+    "보안",
+    "가상자산",
+    "AI"
+   ],
+   "count": 22,
+   "summary": "미국 국가안보국(NSA) 요청으로 앤트로픽은 10월, 구글은 11월부터 AI 기반 암호학 연구를 사실상 중단했고, NSA는 관련 연구에 보안인가를 요구하는 규제를 검토 중입니다. 7일 국내 증시에서는 파이오링크·지니언스·이글루 등 보안주 8개가 상한가를 기록했고 삼성SDS는 10.08% 오른 26만2,000원에 마감했습니다. 비트코인은 5일 4만1,050달러로 2년 11개월 만의 최저까지 밀렸다가 반등했으며, 4~7일 국내 4대 거래소 하루 평균 거래대금은 3조7천억 원으로 직전 나흘의 2.3배가 됐습니다. 김치프리미엄은 한때 4.81%로 올해 최고치였습니다.",
+   "why": "양자내성암호(PQC) 전환 수요가 보안·SI 업종에는 기회가 되지만, 국내 학계에서는 '암호 붕괴' 주장이 과도하다는 반론도 나와 테마성 급등락에 주의가 필요합니다. 김치프리미엄이 커진 것은 국내 저가 매수가 몰렸다는 뜻이어서 변동성에 노출된 개인 투자자 손실 위험도 함께 커졌습니다.",
+   "sources": [
+    {
+     "label": "연합뉴스 (보안주 특징주)",
+     "url": "https://www.yna.co.kr/view/AKR20261207045751008"
+    },
+    {
+     "label": "연합뉴스 (김치프리미엄)",
+     "url": "https://www.yna.co.kr/view/AKR20261207154700002"
+    },
+    {
+     "label": "머니투데이 (NSA AI 암호 연구)",
+     "url": "https://www.mt.co.kr/tech/2026/12/08/2026120717532436155"
+    },
+    {
+     "label": "연합뉴스 (비트코인 4만6천달러)",
+     "url": "https://www.yna.co.kr/view/AKR20261207018800009"
+    },
+    {
+     "label": "연합뉴스 (P-256 보안강도)",
+     "url": "https://www.yna.co.kr/view/AKR20261207129500017"
+    }
+   ]
+  },
+  {
+   "title": "자본시장대전환위 첫 메시지로 유진·다올 인수 '저격'…'50%+1주' 의무공개매수에 제동",
+   "tags": [
+    "자본시장",
+    "M&A",
+    "정책"
+   ],
+   "count": 13,
+   "summary": "대통령 직속 자본시장대전환위원회는 출범 후 첫 안건으로 유진투자증권의 다올투자증권 인수가 '대주주의 1주는 일반주주의 1주와 같다'는 원칙에 맞지 않는다고 지적했습니다. 유진은 1일 이병철 회장 등 주요 주주 지분을 약 3,002억 원에 사들여 지분율을 52.26%로 높이기로 했는데, 이 회장 매각가는 주당 1만3,007원으로 11월 24일 종가(3,180원)보다 309% 높았습니다. 위원회는 국회에 계류된 '50%+1주' 방식 의무공개매수로는 일반주주 보호가 충분치 않다며 공개매수 물량 확대와 안분비례 방식을 검토하고 있습니다. 유진은 인수 조건 재검토를 시사했고 다올에 대한 1,300억 원 자금 수혈 계획도 불투명해졌습니다.",
+   "why": "여야가 합의한 자본시장법 개정안이 수정될 가능성이 생겨 경영권 프리미엄을 낀 M&A 구조 전반에 영향을 줄 수 있습니다. 일반주주 보호는 강화되지만 재무구조가 약한 중소형 증권사의 구조조정이 늦어질 수 있다는 우려도 나옵니다.",
+   "sources": [
+    {
+     "label": "연합뉴스 (의무공개매수 제동)",
+     "url": "https://www.yna.co.kr/view/AKR20261207151100002"
+    },
+    {
+     "label": "연합뉴스 (유진 인수조건 재검토)",
+     "url": "https://www.yna.co.kr/view/AKR20261207068351008"
+    },
+    {
+     "label": "머니투데이 (이례적 저격)",
+     "url": "https://www.mt.co.kr/stock/2026/12/08/2026120717580159325"
+    },
+    {
+     "label": "매일경제 (정부안 제동)",
+     "url": "https://www.mk.co.kr/news/stock/12228133"
+    }
+   ]
+  },
+  {
+   "title": "원/달러 1,314.4원, 2년 2개월 만에 최저…바클레이즈 '내년 말 1,230원'",
+   "tags": [
+    "환율",
+    "수출"
+   ],
+   "count": 10,
+   "summary": "원/달러 환율은 7일 오후 3시 30분 기준 8.3원 내린 1,314.4원으로 2년 2개월 만의 최저 수준을 기록했습니다. 바클레이즈는 반도체 수출 대금을 원화로 바꾸는 기업 달러 매도가 이어진다며 내년 말 전망치를 1,300원에서 1,230원으로 낮췄는데, 이는 올해 6월 고점 1,559원보다 21% 낮은 수준입니다. 근거로는 11월 수출이 1,216억 달러로 전년 대비 100.2% 늘고 반도체 수출이 264.9% 급증한 630억 달러였다는 점을 들었습니다. 바클레이즈는 기업 순달러 매도액을 올해 4분기 1,140억 달러, 내년 1분기 1,100억 달러로 추정했습니다.",
+   "why": "원화 강세는 수입물가와 해외여행·직구 비용을 낮추지만, 수출기업의 원화 환산 이익과 해외자산을 가진 투자자의 수익률에는 부담이 됩니다. 미국이 금리를 올리는 와중에도 원화가 강해지는 흐름이 FOMC 이후에도 이어질지가 관심입니다.",
+   "sources": [
+    {
+     "label": "연합뉴스 (원/달러 환율)",
+     "url": "https://www.yna.co.kr/view/AKR20261207117700002"
+    },
+    {
+     "label": "연합뉴스 (바클레이즈 전망)",
+     "url": "https://www.yna.co.kr/view/AKR20261207114100008"
+    },
+    {
+     "label": "조선일보 (2년 2개월 최저)",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/07/MPKIXO5KEZFTDBYKQ6SNV7EMOY/"
+    },
+    {
+     "label": "서울경제 (환율 1320원 하회)",
+     "url": "https://www.sedaily.com/article/20123699"
+    }
+   ]
+  }
+ ],
+ "global": [
+  {
+   "title": "엔비디아, '내부통제 중대 결함'에 분기보고서 지연…주가 5.72%↓, 대만 증시 5% 급락",
+   "tags": [
+    "반도체",
+    "AI",
+    "지배구조"
+   ],
+   "count": 32,
+   "summary": "엔비디아는 SEC 공시에서 젠슨 황 CEO의 불륜 등 사내 규정 위반과 관련해 재무보고 내부통제에 '중대한 결함'이 있어 10-Q 분기보고서를 제때 내지 못한다고 밝혔고, 대만에서 이뤄진 수출통제 품목 출하도 재평가하고 있다고 했습니다. 주가는 지난 금요일 약 8%에 이어 7일 5.72% 내렸습니다. 같은 날 대만 자취안지수는 5.07% 떨어진 38,886.28로 마감했고 TSMC는 5.31% 내렸습니다. 황 CEO는 현지 10일(목) 하원 정보위원회 비공개 청문회에 다시 출석하며, 러트닉 상무장관에게는 공화당 안에서도 사퇴 압박이 나오고 있습니다.",
+   "why": "개별 기업의 지배구조 문제가 수출통제·공급망 리스크로 번지면서 대만·한국 반도체 공급망 전반의 할인 요인이 되고 있습니다. 보고서 제출 시점과 황 CEO 거취가 AI 반도체 투자심리의 단기 분수령입니다.",
+   "sources": [
+    {
+     "label": "BBC (분기보고서 지연)",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "label": "연합뉴스 (대만 증시 5% 급락)",
+     "url": "https://www.yna.co.kr/view/AKR20261207119000089"
+    },
+    {
+     "label": "연합뉴스 (대만 직원 AI서버 밀수출)",
+     "url": "https://www.yna.co.kr/view/AKR20261207073300073"
+    },
+    {
+     "label": "연합뉴스 (러트닉 사퇴 압박)",
+     "url": "https://www.yna.co.kr/view/AKR20261207060000009"
+    },
+    {
+     "label": "Reuters (러트닉 감독 책임)",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "테슬라·스페이스X '사상 최대' 합병 협상 결렬…테슬라 10.36% 급락",
+   "tags": [
+    "M&A",
+    "전기차",
+    "우주"
+   ],
+   "count": 16,
+   "summary": "테슬라는 7일 SEC 공시에서 스페이스X와 기업가치 평가 등 조건에 합의하지 못해 합병 협상을 종료했다고 밝혔고, 스페이스X는 독자 전략에 집중하겠다고 했습니다. 테슬라 주가는 장 초반 12.9% 내린 357.70달러까지 밀렸다가 10.36% 하락으로 마감했고, 스페이스X도 2.9% 내린 128.20달러에 마쳤습니다. FT는 합병 회사의 시가총액을 최소 3조5천억 달러로 추산했으며, 연합뉴스는 최근 2주간 테슬라 주가가 19% 오른 것이 몸값 이견의 원인이 됐다고 전했습니다. 스페이스X의 상장 후 180일 보호예수는 현지 8일 풀립니다.",
+   "why": "AI·데이터센터·로봇 사업을 하나로 묶으려던 머스크의 구상에 제동이 걸리면서 테슬라는 사이버캡·옵티머스 계획을 독자적으로 입증해야 하는 부담을 안게 됐습니다. 서학개미 보유 비중이 큰 종목이라 국내 투자자 손익에도 직접 영향을 줍니다.",
+   "sources": [
+    {
+     "label": "연합뉴스 (합병 무산 종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261207163852009"
+    },
+    {
+     "label": "Bloomberg (합병 협상 종료)",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5"
+    },
+    {
+     "label": "Reuters (기업가치 교착)",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
+    },
+    {
+     "label": "BBC (합병 결렬)",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "label": "Yahoo Finance (스페이스X 보호예수)",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcm9tdWpZMjVYbW5CejFaRDV1c2wydWF6VHIwaVlFVEh6MEFWaURSTlNOTWg4c1NoMkc5Qi1hOUh3QzU0RjV5UXpoUk5fandFX2Q1bEMtNl9ZOWNOTWc2eU1nTTVCSzJ4YTlQSTlMbGtoRTlUeXdtMDJfdG0wMFROcGNmR2taY1V4OVpnT2NpQkpmcW9RWGc?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "이번 주 FOMC 0.25%p 인상 확률 94.6%…일본·유럽·영국도 긴축 저울질",
+   "tags": [
+    "금리",
+    "통화정책"
+   ],
+   "count": 14,
+   "summary": "연준은 현지 8~9일 올해 마지막 FOMC를 열며, CME 페드워치 기준 0.25%포인트 인상 확률은 94.6%, 0.5%포인트 인상 확률은 5.4%입니다. 11월 비농업 고용이 6천 명 줄어 예상치(9만 명 증가)를 크게 밑돌았지만 실업률이 4.0%로 낮아져 '빅스텝' 우려만 줄었을 뿐 인상 기조는 유지될 것이라는 분석이 많습니다. 로이터는 일본은행이 12월 인상을 하되 연속 인상에는 신중하다고 보도했고, 차기 ECB 총재 데 코스는 '절제된' 긴축을 지지했습니다. 트럼프 대통령은 '실질적 인플레이션은 없다'며 대폭 인하를 요구했습니다.",
+   "why": "케빈 워시 의장 취임 후 두 번째 인상이 유력한 만큼 시장의 관심은 내년 점도표와 기자회견 발언으로 옮겨가고 있습니다. 주요국이 동시에 긴축에 나서면 성장주 밸류에이션과 신흥국 자금 흐름에 부담이 커질 수 있습니다.",
+   "sources": [
+    {
+     "label": "연합뉴스 (빅스텝 우려 완화)",
+     "url": "https://www.yna.co.kr/view/AKR20261207021200008"
+    },
+    {
+     "label": "머니투데이 (페드워치 확률)",
+     "url": "https://www.mt.co.kr/world/2026/12/08/2026120807132816441"
+    },
+    {
+     "label": "Reuters (BOJ 12월 인상)",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXZPYXJMamltcnl6bFN4TkRWaExFdG1Vd3RVY3VzN0ZDZmt6RHBNajdBb3RIenVZRHlFd3Q5cmRESG1jSVdac1pWQ2RmV3hTVGl6MzFWN1ZNUS1QM3VrMktVZ1ZkRzZBcmVYTzNOOTlfMEtoaDZrakU1YjRRNmppZUV4bk43RVVXdndhcjlLTDh1WFlOalNxaW9zcEgwbElfdmV6Y2ZUS3Rxeno4UnJjc0hR?oc=5"
+    },
+    {
+     "label": "Reuters (ECB 데 코스)",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUYtYlFVNFJFSFJHamoyUVVWZVRKUXRoaDBLRGxyRmsxMGFBMUxnOGVuM3RWQTdJWTJLWV9nSkFYdlNXaXRYZWpqbDFMRjFMU3M1cFlsU2NIMU1pRWVXS1VDTTFBa3J2Um02WllWeVdDRmVNZlo4TGlyXzJzc09uTGVYZ3A0Z1Q2aWZxZDdqQ25TRXVUMkI2aGllZlJabXlPd1E?oc=5"
+    },
+    {
+     "label": "AP (트럼프 금리 인하 요구)",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkdwV0djN2ZSbEhET0RuRmFPV0p3ZzRucDlnd3Q1RWdkcnFMMDUxVWdjTjdCN0h3RlVPZi1hOGxENUhaOXk5aUxPNVdLYXNFTElKa1pxZ0JmRlBMU2NsUnpkVG50MzRtaFR0UFd2b1FvWXBPYVNpdElVX1hPUTd3U0xJeVdkS2E4aFpfS0JLeTJrZlJrUnRDd1oxZmdabURLXy12bFlINEd6dw?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "공장·항만·유통 가리지 않는 사이버 공격…네슬레·트랜스넷·울워스도 피해",
+   "tags": [
+    "보안",
+    "공급망"
+   ],
+   "count": 13,
+   "summary": "LG에너지솔루션의 글로벌 생산 중단과 같은 시기에 네슬레는 스위스에서 사이버 공격 가능성을 조사하며 운영에는 영향이 없다고 밝혔습니다. 남아프리카공화국 국영 물류회사 트랜스넷은 사이버 공격 이후 7일(월) 항만 운영이 완전히 재개될 것으로 예상했고, 호주 울워스는 고객 데이터 일부가 온라인에 공개됐다고 밝혔습니다. 블룸버그는 사이버 공격이 일본 최대 규모 IPO까지 무산시켰다고 보도했습니다. 로이터도 공격이 '공장 현장부터 IPO까지' 글로벌 기업을 강타하고 있다고 정리했습니다.",
+   "why": "공격 대상이 정보 유출에서 생산·물류 중단으로 옮겨가면서 기업의 사이버 리스크가 곧바로 실적과 공급망 리스크가 되고 있습니다. 보험료·보안 투자 증가가 비용 구조에 반영될 가능성도 커졌습니다.",
+   "sources": [
+    {
+     "label": "Reuters (글로벌 사이버 공격)",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk9ScWxERlQ0UUItenNUY0N4M0t3eDhiZmZxNlZ1ak9lOElsbHBidjJFcm4yeDJBcnhobjUyWEljVnZ2Y3I5ZVBERC00VENqbUVtRGVOS1dqSjNzWDg2bG9rRHIxZXFfTG9DUzdIN0lBdmVyd0NtbE1uOXhfYTF2Wl9DNWwtM2JuUHYzaGNxU292dTJ2UDcxNkFnQTBKNHEwTzUzZzBGV3hCUQ?oc=5"
+    },
+    {
+     "label": "Bloomberg (LG엔솔·일본 IPO)",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUJ5aDBfZndBdjdOT21yYWxvYlhKNVpJZ3NEVWhfejBZVm5OZWtudDhPYzNJR2d2TU5jWUtaeWo3MkpfR2o1aGswVy1VWEZncDdTU1NxU0FjdDJ0MGt2eUFXZjBaVDhCTnNUelpYbDRWdVM1eXI2TVZmbkhLMUtTTExWb2ozRGxoTDhBclVYV2N1ZHB3QVFTVm51SDROQnNabVY0Q0tZTnVJSm1YOVVKaENVQQ?oc=5"
+    },
+    {
+     "label": "Reuters (네슬레)",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLW1obno0TTJRVkc1TEQwdVJpOE81cHJ0OGVPVzZnY3RqNFVOVDVVYjZ3Tm1LYll1OUx6eTlRNzJsY3F6MnYxVjMtX3JQdlVGYmFweGhzTGtnd3owVC1sek12aUdlN0NBc2QtVl8yRE11OXVpVmNyODI0QnFrOEZkTVV2NTVmSFhaNno0X21aMUpLMEI0d21rVEJmbmJ0VnlWSjU1czBKU2pTTjJHSUYyVnhZYXBkY0RFNjJMYXo2TQ?oc=5"
+    },
+    {
+     "label": "Reuters (트랜스넷)",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5"
+    },
+    {
+     "label": "Reuters (울워스)",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "'AI 암호 해독' 경고에 NATO·NSA 비상…비트코인 반등에도 불안 여전",
+   "tags": [
+    "AI",
+    "보안",
+    "가상자산"
+   ],
+   "count": 10,
+   "summary": "NSA는 AI를 활용한 암호학 연구를 제한하는 방안을 검토하고 있으며, 마크 뤼터 NATO 사무총장은 AI가 예상보다 빨리 동맹의 암호를 깰 수 있다며 위협을 '매우 심각하게' 보고 있다고 FT에 말했습니다. FT는 미국 기업들이 자사 취약성을 점검하느라 '공황과 혼란'에 빠졌다고 전했고, 독일 금융감독청은 금융회사들에 양자컴퓨팅 위험에 대비하라고 촉구했습니다. 비트코인은 7일 2.5% 올라 4만7천달러선에서 거래됐지만 블룸버그는 반등이 취약하다고 평가했습니다. 코인베이스·블랙록 등은 비트코인 기술 방어를 강화하자는 움직임을 지지했습니다.",
+   "why": "암호 체계 전환 비용이 금융·통신·정부 시스템 전반에 걸친 대형 투자 수요로 이어질 수 있습니다. 동시에 암호에 기반한 가상자산의 신뢰가 흔들려 변동성이 당분간 커질 수 있습니다.",
+   "sources": [
+    {
+     "label": "FT (NATO 암호 경고)",
+     "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1"
+    },
+    {
+     "label": "FT (미국 기업 혼란)",
+     "url": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1"
+    },
+    {
+     "label": "CNBC (NSA 규제 검토)",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN0R1ODhzU0tsOHViY2docFp5OHl4aDZQVXRCakh5Y2xSLTMyQ09qenR6dVA3RC1odFo4V18tV2p2amNzdDNycURVUGhBWlNJTjdXUjlxbGdCNkRQczJPOTV0eU1mR2h3bWNQaGNHV0h6a1Z0MklBNdIBfkFVX3lxTE0xdWVYcUFIMTVhWlJuMnFaQVgzSUlzdFNxUmtRZDlNVzhFOFZ3SXFFTkZ5Y2ViY1dFSHZxNWVudTlobGNGRGNsV003WHJ3SVduVU96Ulc2Tk9JcW9KN2NSU2lLX1M1d05mSUlKODktb3E1d09lRk5RRkxRUFE3UQ?oc=5"
+    },
+    {
+     "label": "Reuters (독일 금융감독청)",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ2dCemZfRmtrNEI5NWhtOUYteERBRE1vS0xJTGhYbjJtTnpKM3hCMThublMzNTQ3cUtUdnRPb3dpV2FnbnlCeE05QU9VQTlmT3k0S2dLRUx6bk83MTlHYVBWUHNnM2Rpeno3Z3NSS09OdjBkVGhDQlJkU2tDcy1sVWFQNjRZNVRtaW9UckdDOF9laFZFTUhoaVNnNzZRQmZab25qcVZlNFZFZTVhZVk4TUlrY1J5ZUZkTVJrNmhJNGk5dFM5?oc=5"
+    },
+    {
+     "label": "Bloomberg (비트코인 방어)",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3d2c01saVAwOTY0SzVGdnhfSnVTVE1YY3d4emNFT01Qa2ZoSTZtWXJtT3psVGlheXJtbTlkZGFCeFBRcEdHby1jYnhmbTBUUlBaZVlJVGRsS3U4UDZiQzNKQlF1WEV1bnFNbTJyZ09Hd0otLVNfWGZycWVZVUdmMGRwZ01FVHdIS21LVEMtM1BDTTlNZlBQMWNGZXVuaW9COC1tYXlFbFRvS3gzanU4blJwWQ?oc=5"
+    }
+   ]
+  }
+ ],
+ "industry": [
+  {
+   "who": "유진투자증권",
+   "what": "자본시장대전환위 비판 뒤 다올투자증권 인수 조건 재검토를 시사했고 1,300억 원 자금 수혈도 불투명해짐",
+   "source": {
+    "label": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207068351008"
+   }
+  },
+  {
+   "who": "SK이노베이션·SKIET",
+   "what": "금감원 정정 요구 두 차례 끝에 합병 증권신고서 효력 발생, 내년 2월 합병 추진",
+   "source": {
+    "label": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207104100003"
+   }
+  },
+  {
+   "who": "한미약품",
+   "what": "황상연 대표가 이사회 해임안 상정 뒤 취임 9개월 만에 연말 자진 사임하기로 결정",
+   "source": {
+    "label": "조선일보",
+    "url": "https://www.chosun.com/economy/science/2026/12/07/ME3TOYJSGZRDOMBUGA3WCMTFHA/"
+   }
+  },
+  {
+   "who": "코오롱티슈진",
+   "what": "무릎 골관절염 치료제 TG-C(옛 인보사)가 두 번째 미국 임상 3상에서도 1차 지표 미충족, 주가 하한가",
+   "source": {
+    "label": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207152700017"
+   }
+  },
+  {
+   "who": "신세계면세점",
+   "what": "공정위가 총수 친척 업체 부당지원 의혹으로 현장조사",
+   "source": {
+    "label": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207118000002"
+   }
+  },
+  {
+   "who": "BNK금융",
+   "what": "부산·경남은행 통합 은행 명칭을 부·울·경 지역 메가뱅크로 검토, 경남도는 '투뱅크 유지' 요구",
+   "source": {
+    "label": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207097700051"
+   }
+  },
+  {
+   "who": "금융위원회",
+   "what": "AI·반도체·우주 등 신산업 대출과 정책펀드 투·융자 면책 대상을 442조 원 규모로 확대",
+   "source": {
+    "label": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261207068000002"
+   }
+  },
+  {
+   "who": "LG유플러스",
+   "what": "일본 KDDI의 스타링크 회선을 넘겨받는 '재재판매' 방식으로 위성인터넷 상품 출시",
+   "source": {
+    "label": "전자신문",
+    "url": "https://www.etnews.com/20261207000368"
+   }
+  },
+  {
+   "who": "에이비엘바이오",
+   "what": "이중항체 면역항암제 ABL503이 미국 FDA 패스트트랙 지정",
+   "source": {
+    "label": "한국경제",
+    "url": "https://www.hankyung.com/article/202612073078i"
+   }
+  },
+  {
+   "who": "버라이즌",
+   "what": "광섬유 인터넷 사업자 피디움을 약 65억 달러에 인수",
+   "source": {
+    "label": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2dqNUhHdUdpREJyXy1xWnpaVUp6dEEwQ0ZwOTY2aTJMa2JmVkVpZXo0WndNMGZUWVhPc2F3aFBrcVpuaXNNSlJGWXJIV0ZwTFdhTDZoMVIyeFR0TzhNQmNySm1WX2h4QUFESllzMEU3OWZmYXBSbXd2U2pEekMycW9oRXAtU08zTnVRRElLY0pLdWhQN3g4bXYzd0VvQkJvNkpfV1JlTTZDUnAwNHV1eg?oc=5"
+   }
+  },
+  {
+   "who": "뉴욕타임스",
+   "what": "영화 리뷰 플랫폼 레터박스드를 3억3천만 달러에 인수",
+   "source": {
+    "label": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0Z0NUdJRjFFdEVob0VUWTZKYzViNHJvcUgydFZiS0dVbk1tMTRtbGNGblloNV9udG54aklPU2dVcDllaEF6Nkw2cWtSanMyY05Ua2kyRmtzTUFveU11b0xWVlFPdVpCNjQya0s0R0JEY1czQkJFTk1BcFJ4ZVhPNjBEbDZ0dmgwN3dBTW5DbkhNUnExbXFfS0c2cUwzZ0Q0ZGoxX1BRWU5qXzJTVWxSZWl5VWlFOFhocHJiVg?oc=5"
+   }
+  },
+  {
+   "who": "블루오리진",
+   "what": "첫 외부 투자 유치를 마치며 기업가치 약 1,400억 달러 평가",
+   "source": {
+    "label": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83VnRKNmpDbDlKbG94dTBFcXhTejNwTW53cXY1cXU3MnlRMFFidmd2ek1vOVRRQkJaNXdOUlo3OUVxSUFvRFRETnNUZnJiRTM2LVdSQS1hZ1czeTYzUTY0Mm9tZFdTLXJLU1lWZDNqb0ZIbGdWQkt5UWo3d3HSAYIBQVVfeXFMTjhhNUV4dGFEb3E2V1V0c3pBVGZsdnBGN2JpYzFRZEVyR2QxVkFJREEzeS1OcndUS0Y5Q1NoUFNnMnpkbHRCOFlFUU5GTzVsanlSWGNDdkdGa0l4Rl9VTGxPbGVKWi1QY2pwM19xbEprZkxUMkkwV3BLa2lXNkFjb0xqUQ?oc=5"
+   }
+  }
+ ],
+ "trends": [
+  {
+   "title": "AI발 '암호 붕괴' 공포가 보안 산업의 판을 바꾼다",
+   "evidence": [
+    {
+     "text": "NSA 요청으로 앤트로픽·구글·오픈AI가 AI 기반 암호 연구를 멈췄고 NSA는 보안인가 의무화를 검토",
+     "source": {
+      "label": "머니투데이",
+      "url": "https://www.mt.co.kr/tech/2026/12/08/2026120717532436155"
+     }
+    },
+    {
+     "text": "국제 암호학계에서 P-256 보안강도가 기존 평가보다 30~40비트 낮을 수 있다는 주장이 힘을 얻음",
+     "source": {
+      "label": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207129500017"
+     }
+    },
+    {
+     "text": "2011년 이전 채굴 후 한 번도 움직이지 않은 비트코인 1,350개가 3일 하루에 이동",
+     "source": {
+      "label": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207055500002"
+     }
+    },
+    {
+     "text": "국내 보안주 8개 상한가, 삼성SDS 10.08% 상승 등 양자내성암호 수혜 기대 반영",
+     "source": {
+      "label": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207045751008"
+     }
+    },
+    {
+     "text": "암호화 스타트업 QIZ Security가 시리즈 A로 1,900만 달러 유치",
+     "source": {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"
+     }
+    }
+   ],
+   "insight": "AI가 암호 해독 속도를 끌어올리면서 양자내성암호 전환이 '먼 미래의 숙제'에서 당장의 투자 과제로 바뀌고 있습니다. 다만 학계에서도 현실 위협의 크기를 두고 이견이 있어, 관련 종목의 급등은 실제 수주로 이어지는지 확인이 필요합니다."
+  },
+  {
+   "title": "사이버 공격의 표적이 '데이터'에서 '생산라인'으로",
+   "evidence": [
+    {
+     "text": "LG에너지솔루션이 6개국 15개 생산시설을 약 32시간 동안 멈춤",
+     "source": {
+      "label": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261207138751003"
+     }
+    },
+    {
+     "text": "산업은행 퇴직연금·뱅킹 해킹으로 216명의 주민번호·계좌번호 등 유출",
+     "source": {
+      "label": "매일경제",
+      "url": "https://www.mk.co.kr/news/economy/12228174"
+     }
+    },
+    {
+     "text": "남아공 트랜스넷 항만 운영이 사이버 공격 뒤 재개 수순",
+     "source": {
+      "label": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWhaWENaMzRUQnBQTm9WOTNtaGFwck9uVUFpRFB2V3BzQkhDR2JEYUNEOG5qclV2a2JwRnZGSHJBX250ZzJiSmhaS1ZOb3hUbHVFY0hpdEZDUm9DWURPazllQ24yNVJXSFlOZXQzeVlmaUI1RmwxWTBqWndzd0F6cmMzQlFFZEQ2S1lZallVa05NZTdYdnR3c1Nwb2YwRGJ6UlVualZqZkRMTGduWTFqbXdRR25zVlRwV0N6QVdUTQ?oc=5"
+     }
+    },
+    {
+     "text": "도어대시 데이터 유출로 2억7,300만 명 이상의 주소 노출",
+     "source": {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+     }
+    },
+    {
+     "text": "LF몰 해킹으로 아이디·휴대전화 번호 등 7개 항목 유출",
+     "source": {
+      "label": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSLWZab2dYVktXNXNQVmdfMWUwdnRDSjhNbUNaa0J1UkpLcGk4SVl2TzdraFJBZkhCUkh2anNaV2VoeS1WN0ZPVWpBTDU0TU1mVVlSVFJ1WWVldnF2T2Utc0E1WkdiZ2dFU3M5ajd5V3BkNnYz0gF0QVVfeXFMUEhtT0xaMmNCOWp2dnFMUkpPZkJUYnc5X25Sbi1iNGZ4TWJiVUJuR0hfa2NkRVROMmJDelA4aXQ2N2hLQVFkeTJlaUFIM0FHR0wtNzdYWHFEYk1EU21md1pldkVqbkxXb21CRmUwMXZjd1ctdkk?oc=5"
+     }
+    }
+   ],
+   "insight": "제조 현장의 클라우드·AI 전환이 빨라질수록 한 번의 침입이 전체 공장을 멈추는 구조적 취약점이 커지고 있습니다. 보안이 비용 항목을 넘어 생산 연속성과 수주 경쟁력을 좌우하는 요소가 되고 있습니다."
+  },
+  {
+   "title": "AI 투자 사이클에 대한 의구심이 메모리·네오클라우드·신용시장으로 확산",
+   "evidence": [
+    {
+     "text": "번스타인이 메모리 가격 정점이 임박했다며 마이크론 목표가를 1,300달러에서 760달러로 41.5% 낮춤",
+     "source": {
+      "label": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261208011700009"
+     }
+    },
+    {
+     "text": "블룸버그 인텔리전스가 네오클라우드 지출 전망을 40% 하향",
+     "source": {
+      "label": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONU5XN3hWT25BN2JxSGc4eXJXUVV5RjFfN2lINGh5V3FOa2FqQnVJRWY0b09WUGlRaXZJUmFPWW1UbkpldmxvNEZtVHVTV0pwTy1uX0wyYmhBQzZZQm9YdGtGT0gxVlQ5dXZnTzFKak02WUNPNWZfdVROZnR1VlN1MWtSdHEtaVN1aDIwRFgxcXBtLXJ1eUhMLS1wMVpyX3EwRUI4MlBHN2tGUFlMeWJTb3Vna2g?oc=5"
+     }
+    },
+    {
+     "text": "소프트뱅크 신용위험이 오픈AI 우려로 2009년 이후 최고 수준",
+     "source": {
+      "label": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdURuZ1Z6el9VejljbWxDR2lNTUpOLXpZUHZla1QxY25fYzhMdmVVOGFTN1RIaEJSMjJHZHFybERFZ19ia1VuQ194dTBhTGIxSl8xbWFJVG5PWFFmNmIwNkpqSDFFN0I3Zk94R0xlMVFKZXllbXAwV2xIb3dtQS0zTEc5X3hHRW9tU2w1YktHWEdLSDBXUURDR0hxQWIwVEhwelRiQi1zRUUwd1YzVFFN?oc=5"
+     }
+    },
+    {
+     "text": "플로리다 연금이 AI 쏠림 위험을 이유로 주식 비중 축소",
+     "source": {
+      "label": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWWJGTlY3ZGNEVGRaWWE0YTV1QlF0QmF4WXVqQnpHbzVzQ1IwVVl5VEhMMC1lckVsdndpRmNocFA3ZWJLTHQ3ZU53c29nT1BjQzR5bV9XbjVSakpMVmVhaEtwdEpBR244ZGsxWGFUdEJ4YTRNTjM0RG9Zck9uMmkzMzlyc09JbmlsUktJS3JlNzNSVXZHSzdMVjN2QUxDb0c4cGpVSFNEVi1FNFlOMV81Yg?oc=5"
+     }
+    },
+    {
+     "text": "BIS는 AI 관련 주가 조정을 '건전한 현상'으로 평가",
+     "source": {
+      "label": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkhlZlpFbHVteHNZT19rUkY1c3prencxa2x0QnNPa3lzSlVWd2g3M0xMREdzelp0MnhZTE5zZnkycnd2YmdfbEdGdzZuaUJtUVZ6cEFSLWx1V00yX2JLdkJraHB2QVdBdFNmMFhwT09yTHBWNEFZaHJBSmZDeTVlNWMxODhadG9UMnVZ?oc=5"
+     }
+    }
+   ],
+   "insight": "오픈AI 성장 둔화와 엔비디아 사태가 겹치면서 시장이 AI 투자의 수익성을 다시 따지기 시작했습니다. 메모리 업황 정점 논쟁은 삼성전자·SK하이닉스 실적 기대와 직결되는 만큼 국내 증시에 가장 민감한 변수입니다."
+  }
+ ],
+ "explainers": [
+  {
+   "title": "LG에너지솔루션 랜섬웨어 공격에 글로벌 공장 전면 중단, 매출의 32% 규모",
+   "summary": "6일 새벽 랜섬웨어 공격으로 전체 생산시설이 멈췄고, 생산 중단 대상 매출이 7조6,616억 원으로 지난해의 32.4%에 해당한다는 내용을 정리했습니다.",
+   "source": {
+    "label": "뉴닉",
+    "url": "https://newneek.co/@newneek/article/49360"
+   }
+  },
+  {
+   "title": "산업은행 해킹으로 주민번호·계좌번호 등 13개 항목 유출, 2차 피해 예방하려면?",
+   "summary": "퇴직연금·뱅킹 사이트 해킹으로 개인신용정보 13개 항목이 새어 나간 경위와 고객이 챙길 주의사항을 담았습니다.",
+   "source": {
+    "label": "뉴닉",
+    "url": "https://newneek.co/@newneek/article/49361"
+   }
+  },
+  {
+   "title": "미국 증시 하루 23시간 거래 시작, 한국 투자자는 낮에도 미국 주식 살 수 있다고?",
+   "summary": "미국 증시가 23시간 거래 체제로 바뀌면서 한국 투자자도 낮 시간에 미국 주식을 사고팔 수 있게 됐다는 점과 거래 시간대를 설명합니다.",
+   "source": {
+    "label": "뉴닉",
+    "url": "https://newneek.co/@newneek/article/49374"
+   }
+  },
+  {
+   "title": "트럼프, FOMC 앞두고 연준에 금리 대폭 인하 촉구, \"주택 시장은 이미 죽었다\"",
+   "summary": "트럼프 대통령의 금리 인하 압박과, 그럼에도 시장이 이번 FOMC의 금리 인상을 기정사실로 보는 이유를 짚었습니다.",
+   "source": {
+    "label": "뉴닉",
+    "url": "https://newneek.co/@newneek/article/49350"
+   }
+  },
+  {
+   "title": "KDI \"주 52시간 상한 올리는 건 성급해\", 유연근로제 먼저 개선해야 하는 이유는?",
+   "summary": "KDI가 근로시간 상한 완화보다 유연근로제의 조정 기간 확대와 요건 간소화를 먼저 제안한 근거를 정리했습니다.",
+   "source": {
+    "label": "뉴닉",
+    "url": "https://newneek.co/@newneek/article/49375"
+   }
+  },
+  {
+   "title": "대만 증시 5%대 급락, AI 서버 물량 재점검, 외인 순매도·환율 부담",
+   "summary": "엔비디아발 AI 서버 물량 재점검으로 대만 증시가 5% 넘게 빠진 상황이 국내 증시에 줄 파장을 다뤘습니다. 머니스토리 인기 6위, 1,582명 읽음.",
+   "source": {
+    "label": "네이버페이 머니스토리",
+    "url": "https://story.pay.naver.com/content/4158_39_C9"
+   }
+  }
+ ],
+ "search_trends": {
+  "note": "Google 트렌드 한국 · 수집 시점 기준",
+  "items": [
+   {
+    "term": "이스코",
+    "traffic": "1000+"
+   },
+   {
+    "term": "天气",
+    "traffic": "500+"
+   },
+   {
+    "term": "파운드리",
+    "traffic": "200+"
+   },
+   {
+    "term": "신인감독 김연경 2",
+    "traffic": "200+"
+   },
+   {
+    "term": "홈플러스",
+    "traffic": "100+"
+   },
+   {
+    "term": "조선소",
+    "traffic": "100+"
+   }
+  ],
+  "comment": "'신인감독 김연경 2'는 김연경 전 선수의 장학사업이 1년 새 11개 종목 22명 지원으로 커졌다는 보도와 함께 관심이 이어졌습니다. 나머지 검색어는 수집된 기사에서 급상승 이유를 확인하지 못했습니다."
+ },
+ "schedule": {
+  "note": "모두 한국 시간",
+  "rows": [
+   {
+    "when": "12/8(화) 밤",
+    "event": "스페이스X 상장 후 180일 보호예수 해제 (현지 8일)",
+    "watch": "합병 무산 직후 매물 출회 여부",
+    "hot": true
+   },
+   {
+    "when": "12/9(수)~10(목)",
+    "event": "미국 FOMC 회의 (현지 8~9일)",
+    "watch": "0.25%p 인상 확률 94.6% 반영",
+    "hot": true
+   },
+   {
+    "when": "12/10(목) 04:00",
+    "event": "FOMC 금리 결정·워시 의장 기자회견",
+    "watch": "내년 점도표와 추가 인상 횟수",
+    "hot": false
+   },
+   {
+    "when": "12/10(목) 07:00",
+    "event": "브로드컴 4분기 실적 콘퍼런스콜 (현지 9일 장 마감 후 발표)",
+    "watch": "AI 반도체 수요 가이던스",
+    "hot": false
+   },
+   {
+    "when": "12/10(목)",
+    "event": "국회 인사청문회 시작 (한준호 행안부·강금실 국정원장 후보자 등)",
+    "watch": "개각 후보자 검증 쟁점",
+    "hot": false
+   },
+   {
+    "when": "12/10(목) 22:30",
+    "event": "미국 11월 소비자물가지수(CPI)",
+    "watch": "FOMC 직후 물가 경로 확인",
+    "hot": false
+   },
+   {
+    "when": "12/11(금)",
+    "event": "젠슨 황 엔비디아 CEO 하원 정보위원회 비공개 출석 (현지 10일)",
+    "watch": "수출통제 강화 논의·CEO 거취",
+    "hot": false
+   },
+   {
+    "when": "12/12(토)",
+    "event": "미국 연방정부 임시예산 시한 (현지 11일)",
+    "watch": "셧다운 여부, 이란전 예산 쟁점",
+    "hot": false
+   }
+  ],
+  "foot": "FOMC 결정 시각은 연준 발표(미 동부 오후 2시)를 한국 시간으로 바꾼 것이며, 서머타임이 끝나 시차는 14시간입니다. 일본은행 금리 결정(12/17~18)은 다음 주 일정이라 넣지 않았습니다.",
+  "sources": [
+   {
+    "label": "연합뉴스 (뉴욕증시 종합·FOMC·CPI)",
+    "url": "https://www.yna.co.kr/view/AKR20261208010751072"
+   },
+   {
+    "label": "Broadcom IR (실적 발표일)",
+    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+   },
+   {
+    "label": "뉴닉 (인사청문회)",
+    "url": "https://newneek.co/@newneek/article/49356"
+   },
+   {
+    "label": "BBC (젠슨 황 비공개 청문회)",
+    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "label": "연합뉴스 (셧다운 시한)",
+    "url": "https://www.yna.co.kr/view/AKR20261208000800071"
+   },
+   {
+    "label": "Yahoo Finance (스페이스X 보호예수)",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcm9tdWpZMjVYbW5CejFaRDV1c2wydWF6VHIwaVlFVEh6MEFWaURSTlNOTWg4c1NoMkc5Qi1hOUh3QzU0RjV5UXpoUk5fandFX2Q1bEMtNl9ZOWNOTWc2eU1nTTVCSzJ4YTlQSTlMbGtoRTlUeXdtMDJfdG0wMFROcGNmR2taY1V4OVpnT2NpQkpmcW9RWGc?oc=5"
+   }
+  ]
+ },
+ "watch": {
+  "opportunities": [
+   {
+    "text": "하나증권은 AI발 암호 위협이 국내 클라우드 업체에 수혜가 될 것으로 봤습니다.",
+    "source": {
+     "label": "하나증권 (연합뉴스)",
+     "url": "https://www.yna.co.kr/view/AKR20261207022000008"
+    }
+   },
+   {
+    "text": "원화 강세와 유가 하락이 겹쳐 수입물가 부담이 줄어들 여지가 있습니다.",
+    "source": {
+     "label": "연합뉴스 (바클레이즈)",
+     "url": "https://www.yna.co.kr/view/AKR20261207114100008"
+    }
+   },
+   {
+    "text": "미국 증시 23시간 거래로 국내 투자자가 낮 시간에 미국 악재에 대응할 수 있게 됐습니다.",
+    "source": {
+     "label": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hallTbmZqd1o1RVYtZkhVM2ZvYTljWDd6WW0xVjZ6SU1wNzB2S3hLdnlGTkhES2FhR09sQ24wSThxYWJPNGN0RExHVEN0UmdYTm1hSkYtclVZUQ?oc=5"
+    }
+   },
+   {
+    "text": "고려아연이 게르마늄 가격 상승 기대에 12% 오르는 등 전략 광물 테마가 부각됐습니다.",
+    "source": {
+     "label": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261207082951008"
+    }
+   }
+  ],
+  "risks": [
+   {
+    "text": "엔비디아 내부통제 문제가 대만·한국 반도체 공급망 리스크로 번질 수 있습니다.",
+    "source": {
+     "label": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261207119000089"
+    }
+   },
+   {
+    "text": "번스타인의 메모리 가격 정점 경고가 삼성전자·SK하이닉스 실적 기대를 낮출 수 있습니다.",
+    "source": {
+     "label": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261208011700009"
+    }
+   },
+   {
+    "text": "제조·금융권 연쇄 해킹이 생산 차질과 개인정보 2차 피해로 이어질 수 있습니다.",
+    "source": {
+     "label": "전자신문",
+     "url": "https://www.etnews.com/20261207000149"
+    }
+   },
+   {
+    "text": "미국 셧다운 시한(현지 11일)과 FOMC 매파 점도표가 겹치면 변동성이 커질 수 있습니다.",
+    "source": {
+     "label": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261208000800071"
+    }
+   }
+  ],
+  "keywords": [
+   "FOMC 점도표",
+   "엔비디아 10-Q",
+   "양자내성암호(PQC)",
+   "LG엔솔 정상화",
+   "의무공개매수",
+   "원/달러 1,300원"
+  ]
+ },
+ "notes": [
+  "미 국채 10년물 금리는 서울파이낸스 한 곳에서만 확인했습니다. WTI·브렌트는 하락 폭(달러)이 보도되지 않아 등락률만 적었습니다.",
+  "ECOS·FRED API 키가 없어 공식 수치는 기사 본문으로 대체했습니다."
+ ]
+}
